@@ -2,7 +2,7 @@
 // importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 
 // Minimal installable Service Worker for Kanz Educational Platform
-const CACHE_NAME = 'kanz-s1-cache-v1'; // تعطيل OneSignal مؤقتاً لضمان تسجيل SW والتثبيت المباشر على كل الشبكات
+const CACHE_NAME = 'kanz-cache-v11'; // تعطيل OneSignal مؤقتاً لضمان تسجيل SW والتثبيت المباشر على كل الشبكات
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
