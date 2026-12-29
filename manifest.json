@@ -1,12 +1,12 @@
 {
-  "name": "موسوعة الكنز أولى إعدادي",
-  "short_name": "موسوعة الكنز أولى إعدادي",
-  "description": "منصة مراجعة الدراسات الاجتماعية الشاملة للأستاذ إسلام سعود",
+  "name": "موسوعة الكنز أولى بكالوريا",
+  "short_name": "موسوعة الكنز أولى بكالوريا",
+  "description": "منصة مراجعة مادة التاريخ للصف الأول بكالوريا - أ/ إسلام سعود",
   "start_url": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "theme_color": "#0F2E22",
-  "background_color": "#F8FAF9",
+  "theme_color": "#12141A",
+  "background_color": "#F5F7F9",
   "icons": [
     {
       "src": "icon-192x192.png",
