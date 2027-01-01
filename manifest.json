@@ -4,7 +4,7 @@
   "description": "منصة مراجعة مادة التاريخ للصف الأول بكالوريا - أ/ إسلام سعود",
   "start_url": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "theme_color": "#12141A",
   "background_color": "#F5F7F9",
   "icons": [
